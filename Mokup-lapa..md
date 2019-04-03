@@ -1,0 +1,1 @@
+Mūsu mokup lapu veidoja Valdis.![](https://user-images.githubusercontent.com/48749221/55462844-60785b80-5600-11e9-9c87-ac6a2316fbe4.jpeg) https://user-images.githubusercontent.com/48749221/55462820-52c2d600-5600-11e9-822d-dcc3d62433cf.jpeg
