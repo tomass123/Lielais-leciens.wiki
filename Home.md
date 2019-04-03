@@ -22,7 +22,7 @@ Uztaisīt html kodu, pa
 Mēs turpinām veidot savu darbu.
  
 Ivars strādā ar raspberryPi un veido kodu ultrasonic sensoram.![](https://user-images.githubusercontent.com/48749221/55462839-5b1b1100-5600-11e9-8af2-1f3748754dcb.jpeg)
-Valdis izveidoja mājas lapas modeli.![](https://user-images.githubusercontent.com/48749221/55462820-52c2d600-5600-11e9-822d-dcc3d62433cf.jpeg) un ![](https://user-images.githubusercontent.com/48749221/55462844-60785b80-5600-11e9-9c87-ac6a2316fbe4.jpeg)
+Valdis izveidoja mājas lapas modeli.![](https://user-images.githubusercontent.com/48749221/55462820-52c2d600-5600-11e9-822d-dcc3d62433cf.jpeg) ![](https://user-images.githubusercontent.com/48749221/55462844-60785b80-5600-11e9-9c87-ac6a2316fbe4.jpeg)
 
 Tomass turpina veikt ierakstus githubā.
 
