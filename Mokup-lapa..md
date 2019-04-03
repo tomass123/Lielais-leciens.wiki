@@ -1,3 +1,7 @@
+## Titullapas kods.
+
+
+
 Mūsu mokup lapu veidoja Valdis. 
 ## Pirmā lapa.
 Tās ietvarā būs instrukcija un testa sākšanas poga. 
