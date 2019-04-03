@@ -1,7 +1,7 @@
 ## Titullapas kods.
+![](https://user-images.githubusercontent.com/48749221/55472621-3bdaae80-5615-11e9-9a2f-66c16694210d.jpeg)
 
-
-
+![](https://user-images.githubusercontent.com/48749221/55472622-3bdaae80-5615-11e9-8eb1-1d989f268506.jpeg)
 Mūsu mokup lapu veidoja Valdis. 
 ## Pirmā lapa.
 Tās ietvarā būs instrukcija un testa sākšanas poga. 
