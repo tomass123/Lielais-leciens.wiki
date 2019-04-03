@@ -10,6 +10,8 @@ Tomass Maļinovskis<br>
 
 ## Projekta ideja
 Uz mājaslapas tiktu attēlots fizikāls tests,kurā cilvēki varētu pārbaudīt, cik augstu viņi lec.
+## Nepieciešamās zināšanas.
+Spēt uzrakstīt html kodu. Savienot raspberry pi ar sensoriem un uzrakstīt kodus. Mēs visas prasmes attīstīsim katru nedēļu veidojot savu projektu.
 
 ## Komandas bilde
 ![](https://user-images.githubusercontent.com/48749221/55463202-34110f00-5601-11e9-8d3b-78c8151cba0d.jpeg)
