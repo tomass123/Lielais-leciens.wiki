@@ -16,12 +16,14 @@ Uz mājaslapas tiktu attēlots fizikāls tests,kurā cilvēki varētu pārbaudī
 
 ## Apraksts
 Savienoti sensori ar raspberry pi.
-
+## 27.03.2019 Nedēļas mērķis 
+Sadalīt godīgi pienākumus un izdomāt tēmu un izveidot modeli mājaslapai ,un strādāt pie mūsu pienākumiem.
 ## 27.03.2019
 Pirmajā stundā mēs vienojāmies par kopēju tēmu, kas ir "Lielais-leciens"
 Otrajā stundā mēs godīgi sadalījām pienākumus Valdis veido stundas darbus un palīdz Hugo ar mājaslapu, Ivars veido raspberry pi kodu un sensoru kodus. Tomass strādā ar github un veido wiki lapu, Hugo veido mājaslapas kodu ar flask.
 Trešajā stundā mēs veicam savus pienākumus un sākam strādāt pie gala produkta "Lielais-leciens".
-
+## 03.04.2019 Nedēļas mērķis 
+Izveidot pabeigtu versiju mājaslapai. Turpināt veidot raspberry pi un mājaslapas html kodu. Papildināt mūsu github wiki.
 ## 03.04.2019
 Mēs turpinām veidot savu darbu.
  
