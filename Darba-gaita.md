@@ -42,6 +42,7 @@ Turpināt strādāt ar mūsu ideju. Izveidot loģisko modeli, turpināt rakstīt
 ## 17.04.2019
 Turpinām veidot kodu priekš mājas lapas. Hugo ar Valdi raksta kodu priekš mājas lapas.
  Hugo veido loģisko modeli.
+
 ![sheeeema](https://user-images.githubusercontent.com/48749221/56267256-fc24c400-60f6-11e9-8bbf-9acbe141a7b6.png)
 
 Hugo turpina veikt ierakstus githubā.
