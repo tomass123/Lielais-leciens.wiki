@@ -37,4 +37,9 @@ Hugo strāda pie mājaslapas dizaina un funkcijām.
 
 Mēs šodien paveicām github ierakstus un to pilnveidošanu. Izveidojām kodu priekš raspberry pi, kā arī izveidojām mājaslapas modeli.
 
-
+##17.04.2019 Nedēļas mērķis 
+Turpināt strādāt ar mūsu ideju. Izveidot loģisko modeli, turpināt rakstīt kodu priekš mājas lapas.
+##17.04.2019
+Turpinām veidot kodu priekš mājas lapas. Hugo ar Valdi raksta kodu priekš mājas lapas. Hugo veido loģisko modeli.
+Hugo turpina veikt ierakstus githubā.
+ 
