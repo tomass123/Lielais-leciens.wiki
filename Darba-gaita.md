@@ -46,4 +46,6 @@ Turpinām veidot kodu priekš mājas lapas. Hugo ar Valdi raksta kodu priekš m�
 ![sheeeema](https://user-images.githubusercontent.com/48749221/56267256-fc24c400-60f6-11e9-8bbf-9acbe141a7b6.png)
 
 Hugo turpina veikt ierakstus githubā.
- 
+
+## 08.05.2019
+Hugo ar Valdi turpina taisīt kodu priekš mājaslapas. 
