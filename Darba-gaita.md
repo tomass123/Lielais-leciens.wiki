@@ -50,3 +50,4 @@ Hugo turpina veikt ierakstus githubā.
 ## 08.05.2019
 Hugo ar Valdi turpina taisīt kodu priekš mājaslapas.
 Ivars taisa python kodu ultrasonic sensoram.
+Tomass papildina github.
