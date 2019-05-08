@@ -48,4 +48,5 @@ Turpinām veidot kodu priekš mājas lapas. Hugo ar Valdi raksta kodu priekš m�
 Hugo turpina veikt ierakstus githubā.
 
 ## 08.05.2019
-Hugo ar Valdi turpina taisīt kodu priekš mājaslapas. 
+Hugo ar Valdi turpina taisīt kodu priekš mājaslapas.
+Ivars taisa python kodu ultrasonic sensoram.
