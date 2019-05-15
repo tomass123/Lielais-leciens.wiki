@@ -49,11 +49,10 @@ Hugo turpina veikt ierakstus githubā.
 
 ## 08.05.2019
 Hugo ar Valdi turpina taisīt kodu priekš mājaslapas.
-Ivars taisa python kodu ultrasonic sensoram.
-Tomass papildina github.
+Ivars un Tomass nav skolā.
 
 
-## 015.05.2019
+## 15.05.2019
 Hugo pabeidz Web lapas izveidi un Valdis papildina github.
 Tomass un Ivars nav skolā.
 
