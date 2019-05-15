@@ -1,0 +1,1 @@
+Hugo mēģina pabeigt web lapu un Valdis papildina Github lapu. Ivars un Tomas nav skolā.
